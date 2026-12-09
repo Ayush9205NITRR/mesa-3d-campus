@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Step Inside Mesa · 360° VR Campus Tour (WeWork Bengaluru)</title>
+  <meta name="description" content="Explore Mesa School of Business (UG) in 360° VR inside WeWork Bengaluru — meet 18-year-old student founders, see how 4 years work, and unlock your MSAT step." />
+  <meta property="og:title" content="Step Inside Mesa · 360° VR Campus Tour (WeWork Bengaluru)" />
+  <meta property="og:description" content="Explore our WeWork Bengaluru floor in 360°, meet 18-year-old founders, and see how to be part of the 200-student cohort." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://ayush9205nitrr.github.io/mesa-3d-campus/panos/pano_main_2k.webp" />
+  <link rel="preload" as="image" href="./panos/pano_main_2k.webp" fetchpriority="high" />
+  <script type="module" crossorigin src="./assets/main-CebWSL4A.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/psv-DQatMpSq.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-DRO_e-L3.css">
+</head>
+<body>
+  <div id="game-shell" class="game-shell">
+    <!-- Zero-Lag Tiled 360° WebVR Viewer -->
+    <div id="vr-viewer" class="vr-viewer"></div>
+
+    <!-- Top Solid-Alpha HUD (Zero backdrop-filter lag!) -->
+    <div class="hud-top">
+      <div class="hud-left-group">
+        <div class="explored-pill">
+          <span id="progress-count" class="explored-badge">0/5</span>
+          <span class="explored-label">EXPLORED</span>
+        </div>
+        <div class="versions-wrap">
+          <button id="versions-btn" class="hud-avatar-pill" type="button" aria-expanded="false">Versions ▾</button>
+          <div id="versions-menu" class="versions-menu hidden" role="menu">
+            <a class="ver-item active" href="./">V1 · Guided 5-Stop 360° Tour</a>
+            <a class="ver-item" href="https://ayush9205nitrr.github.io/mesa-real-vr/">V2 · 5-Clue Gamified VR Quest ↗</a>
+            <a class="ver-item" href="./?fallback=1">V3 · Mobile Scroll Story (No WebGL)</a>
+          </div>
+        </div>
+      </div>
+      <div class="hud-right-group">
+        <button id="gyro-btn" class="hud-gyro-pill" type="button" title="Toggle phone tilt VR">360°</button>
+        <button id="admissions-pill" class="hud-cta-pill" type="button">BE PART OF THIS COHORT →</button>
+      </div>
+    </div>
+
+    <!-- Subtle Drag Hint -->
+    <div id="vr-hint" class="vr-hint">Drag to look 360° · Tap any glowing dot to explore</div>
+
+    <!-- Bottom Guided 5-Stop Dock -->
+    <div id="tour-dock" class="tour-dock" role="navigation" aria-label="Campus tour stops">
+      <button class="dock-btn active" data-stop="founders" type="button">Founders</button>
+      <button class="dock-btn" data-stop="huddle" type="button">Classes</button>
+      <button class="dock-btn" data-stop="builders" type="button">Students</button>
+      <button class="dock-btn" data-stop="your_desk" type="button">Your Desk</button>
+      <button class="dock-btn" data-stop="four_years" type="button">4 Years</button>
+    </div>
+
+    <!-- Bottom Sheet Card (max 78vh per F6) -->
+    <div id="sheet-backdrop" class="sheet-backdrop hidden"></div>
+    <div id="bottom-sheet" class="bottom-sheet hidden-sheet" role="dialog" aria-modal="true">
+      <div class="sheet-handle"></div>
+      <div id="sheet-content" class="sheet-content"></div>
+      <div class="sheet-footer">
+        <button id="sheet-close-btn" class="sheet-close-btn" type="button">Back to 360° Campus</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Automatic Scroll Fallback Shell (F8) -->
+  <div id="fallback-shell" class="fallback-shell hidden"></div>
+
+</body>
+</html>
